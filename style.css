@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+ 
+body {
+    background-color: #f4f7fe;
+    color: #333;
+}
+ 
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+ 
+.header-portal {
+    background-color: #2c2e8a;
+    color: white;
+    padding: 30px 0;
+    width: 100%;
+}
+ 
+.header-portal .container {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+ 
+.header-portal h1 {
+    font-size: 1.4rem;
+    font-weight: 600;
+}
+ 
+.header-portal p {
+    font-size: 0.85rem;
+    opacity: 0.8;
+}
+ 
+.main-content {
+    display: flex;
+    gap: 30px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+ 
+.card {
+    background-color: rgb(255, 255, 255);
+    flex: 1;
+    min-width: 300px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+ 
+.card-title {
+    padding: 20px;
+    color: #2c2e8a;
+    font-weight: bold;
+    font-size: 1.1rem;
+    border-bottom: 1px solid #f0f2f5;
+}
+ 
+.lista-container {
+    display: flex;
+    flex-direction: column;
+}
+ 
+.item {
+    padding: 15px 20px;
+    border-bottom: 1px solid #f0f2f5;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+ 
+.item:last-child {
+    border-bottom: none;
+}
+ 
+.item strong {
+    font-size: 0.95rem;
+    color: #222222;
+}
+ 
+.item span {
+    font-size: 0.85rem;
+    color: #a0a5b8;
+}
+ 
+#lista-professores .item:first-child {
+    background-color: #f0f2f5;
+}
+ 
